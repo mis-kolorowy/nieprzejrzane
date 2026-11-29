@@ -1,4 +1,4 @@
-name: Usun przejrzane wikt
+name: Usun przejrzane jedna sekcja
 
 on:
   schedule:
