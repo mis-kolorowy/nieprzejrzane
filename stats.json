@@ -1,8 +1,8 @@
 {
-  "Ostatnie_sprawdzanie": "2026-12-30T17:06:15.852781+00:00",
+  "Ostatnie_sprawdzanie": "2026-12-31T17:15:55.617946+00:00",
   "Tryb": "full_scan",
-  "Sprawdzono": 40525,
-  "Usunieto_jako_przejrzane": 1,
-  "Bylo": 40525,
-  "Jest": 40524
+  "Sprawdzono": 40524,
+  "Usunieto_jako_przejrzane": 10,
+  "Bylo": 40524,
+  "Jest": 40514
 }
